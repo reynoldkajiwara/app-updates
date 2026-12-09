@@ -6,6 +6,15 @@
     <description>Updates for Sukkiri</description>
     <language>en</language>
     <item>
+      <title>Sukkiri 0.15</title>
+      <pubDate>Wed, 09 Dec 2026 07:58:34 GMT</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>0.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Copy a picture of text, like a screenshot of a slide or a scanned page, and the paste-clean hotkey pastes its words. Read on your Mac; nothing is sent anywhere.</li></ul>]]></description>
+      <enclosure url="https://reynoldkajiwara.github.io/app-updates/sukkiri/Sukkiri-0.15.zip" type="application/octet-stream" sparkle:edSignature="W+FeaTFYKwzKwzyHzMSVahcmyRHCe28JM3+wDhIcZ7f9QOjIvX+X5m9fbqoY4lqGkgqNGsUr/0XVqAOD8XaZDQ==" length="1818232"/>
+    </item>
+    <item>
       <title>Sukkiri 0.14</title>
       <pubDate>Wed, 09 Dec 2026 06:57:38 GMT</pubDate>
       <sparkle:version>7</sparkle:version>
