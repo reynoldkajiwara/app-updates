@@ -6,6 +6,15 @@
     <description>Updates for Kocchi</description>
     <language>en</language>
     <item>
+      <title>Kocchi 1.4</title>
+      <pubDate>Wed, 09 Dec 2026 07:04:35 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Draw on Screen gets an eraser (E), a whiteboard (W) and Save Drawing as Picture (S). Kocchi also reminds you to share your whole screen so viewers see the hand.</li></ul>]]></description>
+      <enclosure url="https://reynoldkajiwara.github.io/app-updates/kocchi/Kocchi-1.4.zip" type="application/octet-stream" sparkle:edSignature="vtIzEbO8xfKVbTmg3qu4iaPmmuJ/p/ZkZGIVqAyvzZbJehsRg46eMyySgxyURHa6rxuc2Kz7cHBmLUjxCtmICA==" length="5807786"/>
+    </item>
+    <item>
       <title>Kocchi 1.3</title>
       <pubDate>Wed, 09 Dec 2026 06:33:36 GMT</pubDate>
       <sparkle:version>5</sparkle:version>
