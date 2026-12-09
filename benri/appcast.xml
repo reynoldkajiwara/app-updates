@@ -6,6 +6,15 @@
     <description>Updates for Benri</description>
     <language>en</language>
     <item>
+      <title>Benri 1.6</title>
+      <pubDate>Wed, 09 Dec 2026 08:02:16 GMT</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Can turn each new screen recording into a much smaller MP4, ready for Teams, Slack or email. Turn it on in Settings &amp;gt; General &amp;gt; Screenshots.</li></ul>]]></description>
+      <enclosure url="https://reynoldkajiwara.github.io/app-updates/benri/Benri-1.6.zip" type="application/octet-stream" sparkle:edSignature="s1ZzDEarBVGXhuGSYOpoFk1RwxE2U2f0e+U5BXg3XH89IiDGgOaHCtw+NJFODTOYk1t2Ub9ovV3uzDqaTW89Dg==" length="3311957"/>
+    </item>
+    <item>
       <title>Benri 1.5</title>
       <pubDate>Wed, 09 Dec 2026 07:01:09 GMT</pubDate>
       <sparkle:version>6</sparkle:version>
