@@ -6,6 +6,15 @@
     <description>Updates for Sukkiri</description>
     <language>en</language>
     <item>
+      <title>Sukkiri 0.14</title>
+      <pubDate>Wed, 09 Dec 2026 06:57:38 GMT</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>0.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Fixes text copied from PDFs, removes hidden characters that sneak in with copied text, and can straighten curly quotes (Settings &gt; Fix).</li></ul>]]></description>
+      <enclosure url="https://reynoldkajiwara.github.io/app-updates/sukkiri/Sukkiri-0.14.zip" type="application/octet-stream" sparkle:edSignature="7fT25TK8pKZunX6YcCWc0a6twgl2UU0q6RIgGVv2guKJ+ArjTGACIfwYq0dVZ2rsGU3RkJwGehfMmr7ecgxfAA==" length="1809737"/>
+    </item>
+    <item>
       <title>Sukkiri 0.13</title>
       <pubDate>Wed, 09 Dec 2026 06:27:21 GMT</pubDate>
       <sparkle:version>6</sparkle:version>
