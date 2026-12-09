@@ -6,6 +6,15 @@
     <description>Updates for Benri</description>
     <language>en</language>
     <item>
+      <title>Benri 1.5</title>
+      <pubDate>Wed, 09 Dec 2026 07:01:09 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Can shrink new screenshots and big copied images automatically, and has a smaller-file video option. Both are off until you turn them on in Settings &gt; General.</li></ul>]]></description>
+      <enclosure url="https://reynoldkajiwara.github.io/app-updates/benri/Benri-1.5.zip" type="application/octet-stream" sparkle:edSignature="mJrBzE3EJnMByiCKvZj4/1RRlBgpJp78j23DrAycTvBf4Y59gkwNczL5b8x0L5orl4qBx+k5JiIsUCATOHmfDg==" length="3303790"/>
+    </item>
+    <item>
       <title>Benri 1.4</title>
       <pubDate>Wed, 09 Dec 2026 06:30:41 GMT</pubDate>
       <sparkle:version>5</sparkle:version>
