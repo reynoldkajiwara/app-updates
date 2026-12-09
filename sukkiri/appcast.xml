@@ -6,6 +6,15 @@
     <description>Updates for Sukkiri</description>
     <language>en</language>
     <item>
+      <title>Sukkiri 0.13</title>
+      <pubDate>Wed, 09 Dec 2026 06:27:21 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Per-app rules: choose apps that get plain text or the original. Send Feedback in the menu.</li></ul>]]></description>
+      <enclosure url="https://reynoldkajiwara.github.io/app-updates/sukkiri/Sukkiri-0.13.zip" type="application/octet-stream" sparkle:edSignature="ji3PMvn7GnYmVrzPqfis9zk23bTnHsgoWviSYan0rk4maThPFtfKC9aAC4EP2wvdexUcbribQ2AbPNLByiFVCA==" length="1730380"/>
+    </item>
+    <item>
       <title>Sukkiri 0.12</title>
       <pubDate>Wed, 25 Nov 2026 09:49:06 GMT</pubDate>
       <sparkle:version>5</sparkle:version>
